@@ -1,0 +1,37 @@
+# Core data + ML
+numpy>=1.25
+pandas>=2.0
+scikit-learn>=1.2
+tqdm
+matplotlib
+
+# Deep learning (CPU-friendly install instruction given below)
+# NOTE: do NOT put 'torch' plain here; install torch using the exact command below.
+
+# NLP / embeddings
+transformers>=4.35
+sentence-transformers>=2.2
+datasets
+
+# Vision
+opencv-python-headless
+Pillow
+albumentations
+
+# Vector similarity & indexing
+hnswlib
+annoy
+
+# Web / serving / metadata
+fastapi
+uvicorn[standard]
+python-multipart
+exifread
+piexif
+
+# Utilities
+joblib
+pyyaml
+geopy
+shapely
+
